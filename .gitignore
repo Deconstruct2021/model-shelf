@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+model-shelf.db
+model-shelf-undo.jsonl
+*.sqlite
+*.sqlite3
